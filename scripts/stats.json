@@ -1,8 +1,7 @@
 {
   "since": 2018,
-  "contributions": 9298,
+  "contributions": 9325,
   "heat": [
-    2,
     2,
     1,
     1,
@@ -41,24 +40,25 @@
     1,
     1,
     1,
+    1,
     1
   ],
   "languages": [
     {
       "name": "TypeScript",
-      "percent": 68.8
+      "percent": 70
     },
     {
       "name": "Rust",
-      "percent": 11.4
+      "percent": 11
     },
     {
       "name": "JavaScript",
-      "percent": 4.8
+      "percent": 4.6
     },
     {
       "name": "Shell",
-      "percent": 4.5
+      "percent": 4.4
     }
   ]
 }
